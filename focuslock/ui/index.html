@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FocusLock</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">F</div>
+        <div>
+          <div class="brand-name">FocusLock</div>
+          <div class="brand-sub">concentração</div>
+        </div>
+      </div>
+      <nav class="nav" id="nav">
+        <a href="#dashboard" data-view="dashboard"><span class="ico">◧</span> Dashboard</a>
+        <a href="#perfis" data-view="perfis"><span class="ico">◎</span> Perfis</a>
+        <a href="#aplicativos" data-view="aplicativos"><span class="ico">▤</span> Aplicativos</a>
+        <a href="#sites" data-view="sites"><span class="ico">◍</span> Sites</a>
+        <a href="#sessoes" data-view="sessoes"><span class="ico">◔</span> Sessões</a>
+        <a href="#estatisticas" data-view="estatisticas"><span class="ico">▦</span> Estatísticas</a>
+        <a href="#config" data-view="config"><span class="ico">⚙</span> Configurações</a>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="pill" id="pill-protect"><span class="dot"></span> <span>verificando…</span></div>
+        <div class="pill" id="pill-browser"><span class="dot"></span> <span>extensão</span></div>
+        <div class="pill" id="pill-state"><span class="dot"></span> <span>IDLE</span></div>
+      </div>
+    </aside>
+    <main class="main" id="view"></main>
+  </div>
+  <div class="toast-area" id="toasts"></div>
+  <div id="modal-root"></div>
+  <script src="app.js"></script>
+</body>
+</html>

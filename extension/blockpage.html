@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Acesso bloqueado — FocusLock</title>
+  <link rel="stylesheet" href="blockpage.css">
+</head>
+<body>
+  <main class="wrap">
+    <div class="lock">◼</div>
+    <h1>ACESSO BLOQUEADO</h1>
+    <p class="lead">Este site não está autorizado no seu perfil atual.</p>
+    <div class="grid">
+      <div><span>Atividade</span><b id="profile">—</b></div>
+      <div><span>Tempo restante</span><b id="remaining">—</b></div>
+      <div><span>Estado</span><b id="phase">—</b></div>
+    </div>
+    <p class="url" id="url"></p>
+    <p class="hint">A tentativa foi registrada no FocusLock como acesso não autorizado.</p>
+    <button id="back">Retornar à atividade programada</button>
+  </main>
+  <script src="blockpage.js"></script>
+</body>
+</html>

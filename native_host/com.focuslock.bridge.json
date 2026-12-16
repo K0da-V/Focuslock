@@ -1,0 +1,9 @@
+﻿{
+    "path":  "C:\\Users\\conta\\FocusLock\\native_host\\focuslock_nm.bat",
+    "description":  "FocusLock native messaging bridge",
+    "name":  "com.focuslock.bridge",
+    "allowed_origins":  [
+                            "chrome-extension://pkaagomlabelnepgogdmnkgcgdmpanod/"
+                        ],
+    "type":  "stdio"
+}

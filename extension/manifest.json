@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "FocusLock",
+  "version": "1.1.0",
+  "description": "Bloqueio de navegação por allowlist durante sessões de concentração do FocusLock.",
+  "permissions": [
+    "declarativeNetRequest",
+    "webNavigation",
+    "tabs",
+    "nativeMessaging",
+    "storage"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "FocusLock" },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxSKOXxKwiToHRRQccMA17JqDtNqI5TgHD2ZpzjD6OyfoRbPuZ/ZREXdpWokPOKqv0pYff53jKcIBFBN/C3yZ+QX+Z41zgnNg57+RthhD3mnc/JDUPYodbEaynrUKyvcj/SGdKVd+tjmSfO4NyJO07SD0N4P8Cc68THlC4WVmcBPjmInfe+NBnU8GOyd5hBPI7ey113ur+WhqtfI3kEtZcudGk9HiENoVDXbWSvVc0Z0xbfmPotPmQXRTUYqqtSxHhraMgNbv/sal7vL30OkV+7zEaUxlMmfw+HbOBMTucoQLiizs+1jowHcwswlDVAQKZHL5tL9puMPSTuYTVb1iNwIDAQAB",
+  "web_accessible_resources": [
+    {
+      "resources": ["blockpage.html", "blockpage.js", "blockpage.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
